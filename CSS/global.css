@@ -162,6 +162,8 @@ hr {
   text-align: center;
   box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
   display: flex;
+  flex-wrap: nowrap;
+  justify-content: space-evenly;
   flex-direction: column;
   align-items: center;
 }
@@ -185,7 +187,7 @@ hr {
   color: rgb(14, 21, 40);
   line-height: 1.4;
   margin: 0;
-  text-align: left;
+  text-align: left; 
 }
 
 #budaimg {
@@ -208,8 +210,6 @@ hr {
   margin-right: auto;
   border-radius: 4px;
   box-shadow: 2px 3px 11px;
-
-
 }
 
 .tituloparafondo {
