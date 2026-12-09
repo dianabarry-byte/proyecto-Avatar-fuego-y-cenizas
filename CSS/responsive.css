@@ -1,0 +1,10 @@
+@media (width<600 px){
+
+    }
+
+
+
+.muestra-celu{
+    display: flex;
+    flex-direction: column;
+}

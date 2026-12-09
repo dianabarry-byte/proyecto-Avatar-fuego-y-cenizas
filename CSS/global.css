@@ -294,3 +294,6 @@ footer {
   margin-top: auto;
   padding: 10px;
 }
+
+.oculto{ display: none;
+}
