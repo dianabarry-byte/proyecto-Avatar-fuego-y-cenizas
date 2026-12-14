@@ -41,7 +41,7 @@
         padding: 14px 18px;
         list-style: none;
         background-color: #3b0707;
-        z-index: 100;
+
     }
 
     .menu-check:checked~.muestra-celu {
@@ -59,6 +59,7 @@
         width: 100%;
         font-size: 14px;
         line-height: 1.5;
+
 
     }
 
@@ -81,7 +82,7 @@
         margin: 2px;
     }
 
-    .galeria-personajes{
+    .galeria-personajes {
         display: flex;
         flex-wrap: wrap;
         justify-content: space-evenly;
@@ -92,15 +93,14 @@
         text-align: center;
     }
 
-    .galeria-personajes li{
+    .galeria-personajes li {
         display: flex;
-        flex-direction: column;
-        justify-content: space-evenly;
+        justify-content: flex-start;
         align-items: center;
-        max-width: 100%;
         flex-wrap: wrap;
-        width: 400px;
-        aspect-ratio: 4 / 3;
+        width: 100%;
+        max-width: 340px;
         box-sizing: border-box;
+        text-align: center;
     }
 }
