@@ -1,11 +1,48 @@
-@media ( max width<768px){
+@media (width <600px) {
+    nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 10px 14px;
+    }
+
+    nav img {
+        max-width: 120px;
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    h1 {
+    font-size: 1.5rem;
+  }
+
+    body {
+        overflow-x: hidden;
+        margin: 0;
+        font-size: 14px;
+    line-height: 1.5
+    }
+
+
+    .oculto-celu {
+        display: none;
+    }
+
+    .muestra-celu {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
 
     }
 
-.oculto-celu{ display: none;
-}
+    .muestra-celu a {
+        font-size: 0.75rem;
+    }
 
-.muestra-celu{
-    display: flex;
-    flex-direction: column;
 }
