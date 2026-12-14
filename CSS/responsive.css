@@ -134,7 +134,7 @@
 
     #fondodeavatar {
         background-image: none;
-       background: radial-gradient(circle at center, #b6b9aecd 0%, #aab9b9 65%, #415f5f 100%);
+        background: radial-gradient(circle at center, #b6b9aecd 0%, #aab9b9 65%, #415f5f 100%);
 
     }
 
@@ -143,8 +143,10 @@
         text-shadow: none;
         color: rgb(92, 7, 7);
         text-decoration: none;
-         line-height: 1.2;
-        
+        line-height: 1.2;
+        padding: 60px 50px;
+        letter-spacing: 0.5px;
+
     }
 
     #agradecimiento {
@@ -152,7 +154,7 @@
         text-shadow: none;
         background-color: rgb(92, 7, 7);
         border-radius: 4px;
-        padding: 18px 20px;
+        padding: 15px 10px;
         text-align: center;
         line-height: 1.4;
     }
