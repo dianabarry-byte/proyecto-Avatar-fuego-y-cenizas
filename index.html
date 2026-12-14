@@ -7,7 +7,7 @@
     <title>Home</title>
     <link rel="shortcut icon" href="./Img/icono de pestaña.webp" type="image/x-icon">
     <link rel="stylesheet" href="./CSS/global.css">
-     <link rel="stylesheet" href="./CSS/responsive.css">
+    <link rel="stylesheet" href="./CSS/responsive.css">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,6 +27,9 @@
 
     <nav>
         <a class="Logohome" href="./index.html"><img src="./Img/Logo.webp" alt="ir al Home" width="300"></a>
+        <input type="checkbox" id="menu-hamburguesa" class="menu-check">
+        <label for="menu-hamburguesa" class="menu-icono">☰</label>
+        
         <ul class="muestra-celu">
             <li><a class="liNav" href="./Pages/Sinopsis.html">SINOPSIS</a></li>
             <li><a class="liNav" href="./Pages/reparto.html">REPARTO</a></li>
@@ -45,14 +48,19 @@
             <P class="descripciondehome">
                 <Strong>Avatar: Fuego y Ceniza (Avatar: Fire and Ash)</Strong> es una superproducción de ciencia
                 ficción, aventuras y cine épico dirigida por James Cameron.
-                La trama principal sumerge a Jake Sully y Neytiri en una fase mucho más oscura del conflicto por Pandora, expandiendo el universo conocido al introducir a los
+                La trama principal sumerge a Jake Sully y Neytiri en una fase mucho más oscura del conflicto por
+                Pandora, expandiendo el universo conocido al introducir a los
                 Mangkwan (el Pueblo de las Cenizas), un clan Navi agresivo que rompe con la visión idealizada de los
                 nativos vista en entregas anteriores.
             </P>
         </article>
 
         <article id="cancion">
-        <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/6KpRobJxwZ4pOxsq8ccUUh?utm_source=generator&theme=0&si=56ed0447ac144390" width="60%" height="142" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            <iframe data-testid="embed-iframe" style="border-radius:12px"
+                src="https://open.spotify.com/embed/track/6KpRobJxwZ4pOxsq8ccUUh?utm_source=generator&theme=0&si=56ed0447ac144390"
+                width="60%" height="142" frameBorder="0" allowfullscreen=""
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                loading="lazy"></iframe>
         </article>
     </main>
 </body>
