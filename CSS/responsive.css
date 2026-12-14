@@ -101,5 +101,12 @@
         max-width: 290px;
         box-sizing: border-box;
         text-align: center;
+        font-size: 14px;
     }
+
+    .oculto-celu {
+        display: none;
+    }
+
+    
 }
