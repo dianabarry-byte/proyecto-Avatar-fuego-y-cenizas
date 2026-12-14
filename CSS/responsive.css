@@ -108,5 +108,16 @@
         display: none;
     }
 
-    
+    #budaimg {
+       width: 180px;
+        height: 230px;
+        object-fit: cover;
+    }
+    #tecnologiasimg{
+         width: 250px;
+        height: 180px;
+        object-fit: cover;
+    }
+
+
 }
