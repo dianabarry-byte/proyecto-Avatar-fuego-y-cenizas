@@ -1,4 +1,9 @@
 @media (width <600px) {
+
+    * {
+        box-sizing: border-box;
+    }
+
     nav {
         display: flex;
         align-items: center;
@@ -16,14 +21,17 @@
     }
 
     h1 {
-    font-size: 1.5rem;
-  }
+        font-size: 1.5rem;
+    }
 
     body {
         overflow-x: hidden;
-        margin: 0;
+        margin: 0 auto;
+        padding: 0;
+        width: 100%;
         font-size: 14px;
-    line-height: 1.5
+        line-height: 1.5;
+
     }
 
 
