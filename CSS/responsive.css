@@ -2,7 +2,8 @@
 
     }
 
-
+.oculto-celu{ display: none;
+}
 
 .muestra-celu{
     display: flex;
