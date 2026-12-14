@@ -53,4 +53,14 @@
         font-size: 0.75rem;
     }
 
+    footer {
+        font-size: 9px;
+    }
+
+    footer a img {
+        width: 24px;
+        height: auto;
+        margin: 2px;
+    }
+
 }
