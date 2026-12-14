@@ -110,14 +110,27 @@
     }
 
     #budaimg {
-       width: 180px;
+        width: 180px;
         height: 230px;
         object-fit: cover;
     }
-    #tecnologiasimg{
-         width: 250px;
+
+    #tecnologiasimg {
+        width: 250px;
         height: 180px;
         object-fit: cover;
     }
+
+    form,
+    fieldset {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        margin: 0 auto;
+        padding: 14px;
+        box-sizing: border-box;
+
+    }
+
 
 }
