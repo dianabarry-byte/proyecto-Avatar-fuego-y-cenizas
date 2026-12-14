@@ -12,6 +12,7 @@
         gap: 12px;
         padding: 10px 14px;
         position: relative;
+        z-index: 9999;
     }
 
     nav img {
@@ -118,6 +119,5 @@
         height: 180px;
         object-fit: cover;
     }
-
 
 }
