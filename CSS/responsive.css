@@ -134,18 +134,17 @@
 
     #fondodeavatar {
         background-image: none;
-        background: radial-gradient(circle at center, #b6b9aecd 0%, #aab9b9 65%, #415f5f 100%);
-
+    
     }
 
     .text-focus-in {
         text-align: center;
         text-shadow: none;
-        color: rgb(92, 7, 7);
+        color: rgb(0, 0, 0);
         text-decoration: none;
         line-height: 1.2;
-        padding: 60px 50px;
-        letter-spacing: 0.5px;
+        padding: 30px 50px;
+        font-size: 25px;
 
     }
 
@@ -154,11 +153,14 @@
         text-shadow: none;
         background-color: rgb(92, 7, 7);
         border-radius: 4px;
-        padding: 15px 10px;
+        padding: 15px 8px;
         text-align: center;
         line-height: 1.4;
+        font-size: medium;
     }
 
-
+#footerconfirmacion{
+    display: block;
+}
 
 }
