@@ -53,6 +53,11 @@
         font-size: 1.5rem;
     }
 
+    .descripciondehome {
+        line-height: 1.4;
+        font-size: small;
+    }
+
     body {
         overflow-x: hidden;
         margin: 0 auto;
@@ -63,8 +68,6 @@
 
 
     }
-
-
     .oculto-celu {
         display: none;
     }
@@ -134,7 +137,7 @@
 
     #fondodeavatar {
         background-image: none;
-    
+
     }
 
     .text-focus-in {
@@ -159,8 +162,8 @@
         font-size: medium;
     }
 
-#footerconfirmacion{
-    display: block;
-}
+    #footerconfirmacion {
+        display: block;
+    }
 
 }
