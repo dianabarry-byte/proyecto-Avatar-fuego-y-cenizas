@@ -68,6 +68,7 @@
 
 
     }
+
     .oculto-celu {
         display: none;
     }
@@ -165,5 +166,15 @@
     #footerconfirmacion {
         display: block;
     }
+.muestra-celu:hover{
+    transform: none;
+    background-color: transparent;
+    color: inherit;
+    opacity: 1;
+    box-shadow: none;
+    transition: none; 
+    animation: none; 
+  }
 
 }
+
