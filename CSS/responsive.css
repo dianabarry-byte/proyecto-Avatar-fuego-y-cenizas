@@ -162,6 +162,10 @@
         line-height: 1.4;
         font-size: medium;
     }
+#cancion iframe{
+    width: 100% !important;
+    height: 152px;
+}
 
     #footerconfirmacion {
         display: block;
